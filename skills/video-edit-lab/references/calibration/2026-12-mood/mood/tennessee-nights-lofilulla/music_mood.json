@@ -1,0 +1,822 @@
+{
+ "duration": 120.0,
+ "tempo": null,
+ "key": "A# major",
+ "key_corr": 0.87,
+ "key_margin": 0.067,
+ "key_note": "margin < 0.03 = mode uncertain (modal, atonal or 808-only): trust your ear",
+ "arousal": 0.44,
+ "valence_proxy": 0.4,
+ "mood_candidates": [
+  "warm",
+  "nostalgic",
+  "dreamy"
+ ],
+ "mean_sustain": 0.82,
+ "median_brightness_hz": 2833,
+ "median_low_share": 0.224,
+ "median_onsets_per_s": 3.2,
+ "peak_phrase": [
+  112.0,
+  116.0
+ ],
+ "calmest_phrase": [
+  0.0,
+  4.0
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 4.0,
+   "loud_db": -4.3,
+   "brightness_hz": 1926,
+   "sustain": 0.8,
+   "low_share": 0.339,
+   "air_share": 0.0003,
+   "mid_share": 0.443,
+   "onsets_per_s": 2.5,
+   "mid_onset_ratio": 0.33,
+   "riser_slope": 3.11,
+   "sub_share": 0.032,
+   "flatness": 0.0032,
+   "energy": 0.1,
+   "texture": [
+    "rising (riser/build)",
+    "sparse"
+   ],
+   "arousal": 0.43,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam",
+    "long holds >= 1.6 s, one move per accent"
+   ]
+  },
+  {
+   "start": 4.0,
+   "end": 8.0,
+   "loud_db": -4.0,
+   "brightness_hz": 2225,
+   "sustain": 0.81,
+   "low_share": 0.372,
+   "air_share": 0.0011,
+   "mid_share": 0.422,
+   "onsets_per_s": 3.2,
+   "mid_onset_ratio": 0.27,
+   "riser_slope": -0.81,
+   "sub_share": 0.12,
+   "flatness": 0.0072,
+   "energy": 0.23,
+   "texture": [],
+   "arousal": 0.51,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 8.0,
+   "end": 12.0,
+   "loud_db": -3.9,
+   "brightness_hz": 2326,
+   "sustain": 0.82,
+   "low_share": 0.366,
+   "air_share": 0.0013,
+   "mid_share": 0.442,
+   "onsets_per_s": 3.2,
+   "mid_onset_ratio": 0.28,
+   "riser_slope": 1.21,
+   "sub_share": 0.133,
+   "flatness": 0.0082,
+   "energy": 0.24,
+   "texture": [
+    "rising (riser/build)"
+   ],
+   "arousal": 0.51,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam"
+   ]
+  },
+  {
+   "start": 12.0,
+   "end": 16.0,
+   "loud_db": -1.1,
+   "brightness_hz": 2564,
+   "sustain": 0.89,
+   "low_share": 0.292,
+   "air_share": 0.0026,
+   "mid_share": 0.649,
+   "onsets_per_s": 4.2,
+   "mid_onset_ratio": 0.27,
+   "riser_slope": 2.98,
+   "sub_share": 0.076,
+   "flatness": 0.0096,
+   "energy": 0.61,
+   "texture": [
+    "sustained/pad",
+    "rising (riser/build)"
+   ],
+   "arousal": 0.54,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam"
+   ]
+  },
+  {
+   "start": 16.0,
+   "end": 20.0,
+   "loud_db": -1.6,
+   "brightness_hz": 2777,
+   "sustain": 0.86,
+   "low_share": 0.189,
+   "air_share": 0.0045,
+   "mid_share": 0.529,
+   "onsets_per_s": 3.0,
+   "mid_onset_ratio": 0.27,
+   "riser_slope": 1.64,
+   "sub_share": 0.079,
+   "flatness": 0.009,
+   "energy": 0.41,
+   "texture": [
+    "rising (riser/build)"
+   ],
+   "arousal": 0.39,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam"
+   ]
+  },
+  {
+   "start": 20.0,
+   "end": 24.0,
+   "loud_db": -1.4,
+   "brightness_hz": 2740,
+   "sustain": 0.79,
+   "low_share": 0.134,
+   "air_share": 0.0061,
+   "mid_share": 0.39,
+   "onsets_per_s": 3.5,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": -0.27,
+   "sub_share": 0.0,
+   "flatness": 0.0129,
+   "energy": 0.48,
+   "texture": [],
+   "arousal": 0.41,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 24.0,
+   "end": 28.0,
+   "loud_db": -2.7,
+   "brightness_hz": 2830,
+   "sustain": 0.89,
+   "low_share": 0.449,
+   "air_share": 0.0042,
+   "mid_share": 0.479,
+   "onsets_per_s": 4.0,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 0.06,
+   "sub_share": 0.165,
+   "flatness": 0.0113,
+   "energy": 0.52,
+   "texture": [
+    "sustained/pad"
+   ],
+   "arousal": 0.65,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 28.0,
+   "end": 32.0,
+   "loud_db": -1.5,
+   "brightness_hz": 2975,
+   "sustain": 0.8,
+   "low_share": 0.389,
+   "air_share": 0.0061,
+   "mid_share": 0.449,
+   "onsets_per_s": 4.0,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 0.28,
+   "sub_share": 0.168,
+   "flatness": 0.0145,
+   "energy": 0.64,
+   "texture": [],
+   "arousal": 0.62,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 32.0,
+   "end": 36.0,
+   "loud_db": -1.9,
+   "brightness_hz": 2749,
+   "sustain": 0.83,
+   "low_share": 0.289,
+   "air_share": 0.0043,
+   "mid_share": 0.538,
+   "onsets_per_s": 3.8,
+   "mid_onset_ratio": 0.27,
+   "riser_slope": -1.24,
+   "sub_share": 0.001,
+   "flatness": 0.0126,
+   "energy": 0.51,
+   "texture": [],
+   "arousal": 0.52,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 36.0,
+   "end": 40.0,
+   "loud_db": -2.1,
+   "brightness_hz": 2757,
+   "sustain": 0.89,
+   "low_share": 0.139,
+   "air_share": 0.0031,
+   "mid_share": 0.405,
+   "onsets_per_s": 4.0,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": 0.15,
+   "sub_share": 0.066,
+   "flatness": 0.009,
+   "energy": 0.43,
+   "texture": [
+    "sustained/pad"
+   ],
+   "arousal": 0.42,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo"
+   ]
+  },
+  {
+   "start": 40.0,
+   "end": 44.0,
+   "loud_db": -0.3,
+   "brightness_hz": 3106,
+   "sustain": 0.88,
+   "low_share": 0.224,
+   "air_share": 0.0088,
+   "mid_share": 0.315,
+   "onsets_per_s": 3.5,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": 2.49,
+   "sub_share": 0.103,
+   "flatness": 0.0188,
+   "energy": 0.66,
+   "texture": [
+    "sustained/pad",
+    "bright tone",
+    "rising (riser/build)"
+   ],
+   "arousal": 0.49,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam"
+   ]
+  },
+  {
+   "start": 44.0,
+   "end": 48.0,
+   "loud_db": 0.1,
+   "brightness_hz": 2883,
+   "sustain": 0.8,
+   "low_share": 0.129,
+   "air_share": 0.0079,
+   "mid_share": 0.746,
+   "onsets_per_s": 3.2,
+   "mid_onset_ratio": 0.27,
+   "riser_slope": -0.26,
+   "sub_share": 0.038,
+   "flatness": 0.0218,
+   "energy": 0.61,
+   "texture": [
+    "melodic/mid-led: check for vocals by ear"
+   ],
+   "arousal": 0.39,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "cut on words, faces and eyes, text moves on syllables"
+   ]
+  },
+  {
+   "start": 48.0,
+   "end": 52.0,
+   "loud_db": -0.6,
+   "brightness_hz": 2660,
+   "sustain": 0.86,
+   "low_share": 0.357,
+   "air_share": 0.0036,
+   "mid_share": 0.644,
+   "onsets_per_s": 3.2,
+   "mid_onset_ratio": 0.27,
+   "riser_slope": 0.91,
+   "sub_share": 0.132,
+   "flatness": 0.013,
+   "energy": 0.59,
+   "texture": [],
+   "arousal": 0.52,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 52.0,
+   "end": 56.0,
+   "loud_db": -0.3,
+   "brightness_hz": 2831,
+   "sustain": 0.8,
+   "low_share": 0.269,
+   "air_share": 0.0058,
+   "mid_share": 0.66,
+   "onsets_per_s": 3.0,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": -1.15,
+   "sub_share": 0.092,
+   "flatness": 0.0157,
+   "energy": 0.59,
+   "texture": [],
+   "arousal": 0.46,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 56.0,
+   "end": 60.0,
+   "loud_db": -0.3,
+   "brightness_hz": 3218,
+   "sustain": 0.78,
+   "low_share": 0.148,
+   "air_share": 0.0124,
+   "mid_share": 0.647,
+   "onsets_per_s": 4.0,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 1.12,
+   "sub_share": 0.067,
+   "flatness": 0.032,
+   "energy": 0.73,
+   "texture": [
+    "bright tone",
+    "rising (riser/build)"
+   ],
+   "arousal": 0.5,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 64.0,
+   "loud_db": -0.6,
+   "brightness_hz": 2894,
+   "sustain": 0.8,
+   "low_share": 0.169,
+   "air_share": 0.0062,
+   "mid_share": 0.647,
+   "onsets_per_s": 2.8,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": -3.63,
+   "sub_share": 0.052,
+   "flatness": 0.019,
+   "energy": 0.5,
+   "texture": [],
+   "arousal": 0.38,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 68.0,
+   "loud_db": -0.8,
+   "brightness_hz": 3008,
+   "sustain": 0.79,
+   "low_share": 0.224,
+   "air_share": 0.0106,
+   "mid_share": 0.49,
+   "onsets_per_s": 3.2,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": 0.04,
+   "sub_share": 0.086,
+   "flatness": 0.0163,
+   "energy": 0.6,
+   "texture": [
+    "bright tone"
+   ],
+   "arousal": 0.48,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 68.0,
+   "end": 72.0,
+   "loud_db": -1.2,
+   "brightness_hz": 3032,
+   "sustain": 0.88,
+   "low_share": 0.221,
+   "air_share": 0.0068,
+   "mid_share": 0.535,
+   "onsets_per_s": 3.0,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 1.38,
+   "sub_share": 0.105,
+   "flatness": 0.0174,
+   "energy": 0.49,
+   "texture": [
+    "sustained/pad",
+    "bright tone",
+    "rising (riser/build)"
+   ],
+   "arousal": 0.43,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo",
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam"
+   ]
+  },
+  {
+   "start": 72.0,
+   "end": 76.0,
+   "loud_db": -1.2,
+   "brightness_hz": 2803,
+   "sustain": 0.84,
+   "low_share": 0.213,
+   "air_share": 0.0044,
+   "mid_share": 0.718,
+   "onsets_per_s": 3.2,
+   "mid_onset_ratio": 0.27,
+   "riser_slope": 0.75,
+   "sub_share": 0.064,
+   "flatness": 0.0114,
+   "energy": 0.48,
+   "texture": [],
+   "arousal": 0.42,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 76.0,
+   "end": 80.0,
+   "loud_db": -0.6,
+   "brightness_hz": 2827,
+   "sustain": 0.79,
+   "low_share": 0.222,
+   "air_share": 0.0045,
+   "mid_share": 0.717,
+   "onsets_per_s": 3.2,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 0.51,
+   "sub_share": 0.001,
+   "flatness": 0.0152,
+   "energy": 0.54,
+   "texture": [],
+   "arousal": 0.43,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 80.0,
+   "end": 84.0,
+   "loud_db": -1.9,
+   "brightness_hz": 2836,
+   "sustain": 0.83,
+   "low_share": 0.319,
+   "air_share": 0.0041,
+   "mid_share": 0.63,
+   "onsets_per_s": 3.5,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 0.13,
+   "sub_share": 0.104,
+   "flatness": 0.0115,
+   "energy": 0.49,
+   "texture": [],
+   "arousal": 0.52,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 84.0,
+   "end": 88.0,
+   "loud_db": -1.0,
+   "brightness_hz": 2923,
+   "sustain": 0.83,
+   "low_share": 0.337,
+   "air_share": 0.004,
+   "mid_share": 0.595,
+   "onsets_per_s": 3.5,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 0.53,
+   "sub_share": 0.131,
+   "flatness": 0.0122,
+   "energy": 0.58,
+   "texture": [],
+   "arousal": 0.53,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 88.0,
+   "end": 92.0,
+   "loud_db": -1.5,
+   "brightness_hz": 2795,
+   "sustain": 0.84,
+   "low_share": 0.164,
+   "air_share": 0.0041,
+   "mid_share": 0.689,
+   "onsets_per_s": 4.2,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": -1.41,
+   "sub_share": 0.001,
+   "flatness": 0.0124,
+   "energy": 0.53,
+   "texture": [],
+   "arousal": 0.46,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 92.0,
+   "end": 96.0,
+   "loud_db": -1.1,
+   "brightness_hz": 3129,
+   "sustain": 0.79,
+   "low_share": 0.187,
+   "air_share": 0.0102,
+   "mid_share": 0.625,
+   "onsets_per_s": 3.5,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": 1.07,
+   "sub_share": 0.046,
+   "flatness": 0.0234,
+   "energy": 0.58,
+   "texture": [
+    "bright tone",
+    "rising (riser/build)"
+   ],
+   "arousal": 0.47,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam"
+   ]
+  },
+  {
+   "start": 96.0,
+   "end": 100.0,
+   "loud_db": 0.2,
+   "brightness_hz": 3097,
+   "sustain": 0.84,
+   "low_share": 0.273,
+   "air_share": 0.0083,
+   "mid_share": 0.551,
+   "onsets_per_s": 3.2,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 2.22,
+   "sub_share": 0.081,
+   "flatness": 0.0206,
+   "energy": 0.69,
+   "texture": [
+    "bright tone",
+    "rising (riser/build)"
+   ],
+   "arousal": 0.5,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam"
+   ]
+  },
+  {
+   "start": 100.0,
+   "end": 104.0,
+   "loud_db": -0.3,
+   "brightness_hz": 3091,
+   "sustain": 0.73,
+   "low_share": 0.121,
+   "air_share": 0.0091,
+   "mid_share": 0.667,
+   "onsets_per_s": 3.2,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": -1.14,
+   "sub_share": 0.034,
+   "flatness": 0.0323,
+   "energy": 0.59,
+   "texture": [
+    "percussive",
+    "bright tone"
+   ],
+   "arousal": 0.4,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on the felt pulse, punches, shakes"
+   ]
+  },
+  {
+   "start": 104.0,
+   "end": 108.0,
+   "loud_db": -0.9,
+   "brightness_hz": 2644,
+   "sustain": 0.84,
+   "low_share": 0.292,
+   "air_share": 0.0045,
+   "mid_share": 0.678,
+   "onsets_per_s": 3.0,
+   "mid_onset_ratio": 0.27,
+   "riser_slope": 0.19,
+   "sub_share": 0.072,
+   "flatness": 0.0151,
+   "energy": 0.52,
+   "texture": [],
+   "arousal": 0.47,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 108.0,
+   "end": 112.0,
+   "loud_db": -1.4,
+   "brightness_hz": 2920,
+   "sustain": 0.78,
+   "low_share": 0.294,
+   "air_share": 0.0062,
+   "mid_share": 0.579,
+   "onsets_per_s": 3.0,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": -1.48,
+   "sub_share": 0.072,
+   "flatness": 0.0223,
+   "energy": 0.5,
+   "texture": [],
+   "arousal": 0.48,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 112.0,
+   "end": 116.0,
+   "loud_db": 0.2,
+   "brightness_hz": 3103,
+   "sustain": 0.79,
+   "low_share": 0.152,
+   "air_share": 0.0089,
+   "mid_share": 0.667,
+   "onsets_per_s": 4.8,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": 0.21,
+   "sub_share": 0.039,
+   "flatness": 0.0238,
+   "energy": 0.82,
+   "texture": [
+    "bright tone"
+   ],
+   "arousal": 0.54,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  },
+  {
+   "start": 116.0,
+   "end": 120.0,
+   "loud_db": -0.4,
+   "brightness_hz": 2897,
+   "sustain": 0.79,
+   "low_share": 0.134,
+   "air_share": 0.0068,
+   "mid_share": 0.686,
+   "onsets_per_s": 3.8,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": -2.51,
+   "sub_share": 0.026,
+   "flatness": 0.0197,
+   "energy": 0.62,
+   "texture": [],
+   "arousal": 0.43,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "hard cuts on accents; decide by ear"
+   ]
+  }
+ ],
+ "note": "Candidates from numbers. Confirm the mood and the vocal sections by ear; write the final vibe sentence yourself."
+}

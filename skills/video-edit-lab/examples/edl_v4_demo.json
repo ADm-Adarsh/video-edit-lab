@@ -1,0 +1,411 @@
+{
+ "fps": 60,
+ "size": [
+  1920,
+  1080
+ ],
+ "duration": 12.5,
+ "sources": {
+  "tw": "twixtor_clips.mp4",
+  "vo": "voice_clips.mp4"
+ },
+ "texture": {
+  "grain": 0.5,
+  "dust": false,
+  "bloom": 0.35
+ },
+ "cues": {
+  "disable": [
+   "kick_rolls",
+   "flares"
+  ]
+ },
+ "slots": [
+  {
+   "t": 0.0,
+   "src": "tw",
+   "t0": 68.85,
+   "exact": true,
+   "grade": "teal_orange",
+   "eyes": {
+    "auto": "green",
+    "region": [
+     0.2,
+     0.2,
+     0.8,
+     0.7
+    ],
+    "color": [
+     30,
+     30,
+     255
+    ],
+    "from": 0.05,
+    "radius": 20
+   },
+   "glow_fade": {
+    "from": 0.22,
+    "to": 0.45,
+    "hue": "red"
+   }
+  },
+  {
+   "t": 0.533,
+   "src": "black",
+   "exact": true
+  },
+  {
+   "t": 1.167,
+   "src": "tw",
+   "t0": 16.5,
+   "exact": true,
+   "in": {
+    "type": "luma_reveal",
+    "frames": 18
+   },
+   "out": {
+    "type": "luma_hide",
+    "frames": 12
+   }
+  },
+  {
+   "t": 1.65,
+   "src": "black",
+   "exact": true
+  },
+  {
+   "t": 2.305,
+   "src": "tw",
+   "t0": 2.4,
+   "exact": true,
+   "panel_wall": {
+    "dof": 0.5,
+    "panels": [
+     {
+      "src": "tw",
+      "t0": 2.4,
+      "u": 0,
+      "v": 0,
+      "w": 1.6,
+      "h": 0.9,
+      "pop": 2.33
+     },
+     {
+      "src": "tw",
+      "t0": 6.7,
+      "u": 1.7,
+      "v": 0,
+      "w": 1.6,
+      "h": 0.9,
+      "pop": 2.62
+     },
+     {
+      "src": "tw",
+      "t0": 27.2,
+      "u": 0,
+      "v": 1.0,
+      "w": 1.6,
+      "h": 0.9,
+      "pop": 2.95
+     },
+     {
+      "src": "tw",
+      "t0": 59.1,
+      "u": 1.7,
+      "v": 1.0,
+      "w": 1.6,
+      "h": 0.9,
+      "pop": 3.25
+     },
+     {
+      "src": "tw",
+      "t0": 73.4,
+      "u": 3.4,
+      "v": 0,
+      "w": 1.6,
+      "h": 0.9,
+      "pop": 3.6
+     },
+     {
+      "src": "tw",
+      "t0": 89.9,
+      "u": 3.4,
+      "v": 1.0,
+      "w": 1.6,
+      "h": 0.9,
+      "pop": 3.95
+     }
+    ],
+    "cam": [
+     [
+      2.305,
+      {
+       "yaw": -30,
+       "pitch": 10,
+       "roll": -8,
+       "x": 0.8,
+       "y": 0.45,
+       "dist": 2.0
+      }
+     ],
+     [
+      4.83,
+      {
+       "yaw": -14,
+       "pitch": 6,
+       "roll": -4,
+       "x": 2.4,
+       "y": 0.95,
+       "dist": 3.1
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "t": 4.83,
+   "src": "tw",
+   "t0": 23.22,
+   "chapter": {
+    "name": "red_chapter",
+    "amount": 0.75
+   },
+   "in": {
+    "type": "spin_whip",
+    "frames": 10
+   }
+  },
+  {
+   "t": 6.0,
+   "src": "tw",
+   "t0": 79.9,
+   "grade": "warm_faded",
+   "text_window": {
+    "word": "REZE",
+    "letters": [
+     6.05,
+     6.25,
+     6.45,
+     6.65
+    ],
+    "height": 0.42,
+    "glitch_from": 7.35,
+    "outline": [
+     40,
+     200,
+     255
+    ]
+   }
+  },
+  {
+   "t": 7.57,
+   "src": "tw",
+   "t0": 34.3,
+   "chapter": {
+    "name": "warm_city",
+    "amount": 0.5
+   }
+  },
+  {
+   "t": 9.0,
+   "src": "tw",
+   "t0": 6.65,
+   "grade": "warm_faded",
+   "in": {
+    "type": "whiteout",
+    "frames": 16
+   }
+  },
+  {
+   "t": 10.23,
+   "src": "tw",
+   "t0": 47.25,
+   "chapter": {
+    "name": "blue_pool",
+    "amount": 0.6
+   }
+  },
+  {
+   "t": 11.0,
+   "src": "tw",
+   "t0": 48.75,
+   "look": {
+    "kaleido": 6
+   }
+  },
+  {
+   "t": 11.5,
+   "src": "tw",
+   "t0": 65.3,
+   "look": {
+    "silhouette": true
+   }
+  }
+ ],
+ "neon_paths": [
+  {
+   "t_on": 1.25,
+   "t_off": 1.62,
+   "draw": 0.12,
+   "pts": [
+    [
+     0.47,
+     0.18
+    ],
+    [
+     0.45,
+     0.45
+    ],
+    [
+     0.47,
+     0.7
+    ],
+    [
+     0.46,
+     0.95
+    ]
+   ],
+   "color": [
+    40,
+    40,
+    255
+   ],
+   "width": 5
+  },
+  {
+   "t_on": 7.7,
+   "t_off": 8.8,
+   "draw": 0.3,
+   "pts": [
+    [
+     0.05,
+     0.9
+    ],
+    [
+     0.35,
+     0.86
+    ],
+    [
+     0.65,
+     0.88
+    ],
+    [
+     0.95,
+     0.84
+    ]
+   ],
+   "color": [
+    40,
+    230,
+    255
+   ],
+   "width": 3,
+   "electric": 7
+  }
+ ],
+ "lyrics": [
+  {
+   "word": "BOMB",
+   "t_on": 7.65,
+   "t_off": 8.9,
+   "quad": [
+    [
+     0.52,
+     0.18
+    ],
+    [
+     0.92,
+     0.26
+    ],
+    [
+     0.92,
+     0.62
+    ],
+    [
+     0.52,
+     0.66
+    ]
+   ],
+   "height": 0.3,
+   "color": [
+    230,
+    230,
+    240
+   ],
+   "behind": false,
+   "mode": "normal"
+  }
+ ],
+ "stack": [
+  {
+   "word": "READY",
+   "t_on": 9.2,
+   "x": 0.1,
+   "y": 0.3,
+   "height": 0.13,
+   "color": [
+    255,
+    170,
+    40
+   ],
+   "t_off": 10.15
+  },
+  {
+   "word": "SET",
+   "t_on": 9.45,
+   "x": 0.1,
+   "y": 0.46,
+   "height": 0.17,
+   "color": [
+    60,
+    255,
+    90
+   ],
+   "t_off": 10.15
+  },
+  {
+   "word": "BOOM!",
+   "t_on": 9.75,
+   "x": 0.1,
+   "y": 0.66,
+   "height": 0.2,
+   "color": [
+    230,
+    60,
+    255
+   ],
+   "t_off": 10.15
+  }
+ ],
+ "bursts": [
+  {
+   "t": 10.3,
+   "dur": 0.75,
+   "kind": "cross",
+   "center": [
+    0.5,
+    0.42
+   ],
+   "color": [
+    60,
+    200,
+    255
+   ]
+  },
+  {
+   "t": 11.0,
+   "dur": 0.45,
+   "kind": "radial",
+   "center": [
+    0.5,
+    0.5
+   ],
+   "color": [
+    80,
+    200,
+    255
+   ]
+  }
+ ],
+ "_note": "v4 demo: every reference-learned feature in 12.5 s (song intro). Times = song seconds. Replace sources/t0 with your clips; run window_check first."
+}

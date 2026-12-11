@@ -1,0 +1,39 @@
+# Music mood read (Rengoku.mp3, 120.0 s)
+
+- Key/mode estimate: **C major** (corr 0.83, margin 0.119)
+- Arousal 0.33 | valence proxy +0.25 | sustain 0.74 | brightness 2566 Hz | low-end share 0.00 | 4.2 onsets/s
+- Mood candidates: warm, nostalgic, dreamy (confirm by ear)
+- Peak phrase 56.0-60.0 s | calmest 92.0-96.0 s
+
+| Phrase (s) | Energy | Arc | Mood | Texture | Suggested transition / motion family |
+|---|---|---|---|---|---|
+| 0.0-4.0 | 0.09 | `#         ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear, sparse | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables; long holds >= 1.6 s, one move per accent |
+| 4.0-8.0 | 0.21 | `##        ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear, rising (riser/build), sparse | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; speed ramp up, accelerating cuts/strobes, colour drain then slam; cut on words, faces and eyes, text moves on syllables; long holds >= 1.6 s, one move per accent |
+| 8.0-12.0 | 0.33 | `###       ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables |
+| 12.0-16.0 | 0.43 | `####      ` | warm, nostalgic | no bass, melodic/mid-led: check for vocals by ear | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables |
+| 16.0-20.0 | 0.44 | `####      ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables |
+| 20.0-24.0 | 0.44 | `####      ` | warm, nostalgic | no bass, melodic/mid-led: check for vocals by ear | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables |
+| 24.0-28.0 | 0.43 | `####      ` | warm, nostalgic | melodic/mid-led: check for vocals by ear | cut on words, faces and eyes, text moves on syllables |
+| 28.0-32.0 | 0.48 | `#####     ` | warm, nostalgic | melodic/mid-led: check for vocals by ear, rising (riser/build) | speed ramp up, accelerating cuts/strobes, colour drain then slam; cut on words, faces and eyes, text moves on syllables |
+| 32.0-36.0 | 0.51 | `#####     ` | warm, nostalgic | - | hard cuts on accents; decide by ear |
+| 36.0-40.0 | 0.51 | `#####     ` | warm, nostalgic | no bass, bright tone, melodic/mid-led: check for vocals by ear, rising (riser/build) | speed ramp up, accelerating cuts/strobes, colour drain then slam; cut on words, faces and eyes, text moves on syllables |
+| 40.0-44.0 | 0.51 | `#####     ` | euphoric, triumphant | bright tone, melodic/mid-led: check for vocals by ear | cut on words, faces and eyes, text moves on syllables |
+| 44.0-48.0 | 0.55 | `######    ` | laid-back, cool | percussive, no bass, bright hats/air, bright tone, rising (riser/build) | hard cuts on the felt pulse, punches, shakes; speed ramp up, accelerating cuts/strobes, colour drain then slam; grain/sparkle with hats, micro motion, glints |
+| 48.0-52.0 | 0.62 | `######    ` | laid-back, cool | percussive, no bass, bright hats/air, bright tone, melodic/mid-led: check for vocals by ear | hard cuts on the felt pulse, punches, shakes; grain/sparkle with hats, micro motion, glints; cut on words, faces and eyes, text moves on syllables |
+| 52.0-56.0 | 0.83 | `########  ` | euphoric, triumphant | percussive, sub-heavy, bright tone | hard cuts on the felt pulse, punches, shakes; zoom creep/punch with the bass, RGB rumble, drain on dropouts |
+| 56.0-60.0 | 0.86 | `######### ` | euphoric, triumphant | percussive, sub-heavy, bright tone | hard cuts on the felt pulse, punches, shakes; zoom creep/punch with the bass, RGB rumble, drain on dropouts |
+| 60.0-64.0 | 0.80 | `########  ` | euphoric, triumphant | percussive, sub-heavy, bright tone | hard cuts on the felt pulse, punches, shakes; zoom creep/punch with the bass, RGB rumble, drain on dropouts |
+| 64.0-68.0 | 0.79 | `########  ` | euphoric, triumphant | percussive, sub-heavy | hard cuts on the felt pulse, punches, shakes; zoom creep/punch with the bass, RGB rumble, drain on dropouts |
+| 68.0-72.0 | 0.73 | `#######   ` | euphoric, triumphant | percussive, sub-heavy, bright tone | hard cuts on the felt pulse, punches, shakes; zoom creep/punch with the bass, RGB rumble, drain on dropouts |
+| 72.0-76.0 | 0.70 | `#######   ` | euphoric, triumphant | percussive, sub-heavy | hard cuts on the felt pulse, punches, shakes; zoom creep/punch with the bass, RGB rumble, drain on dropouts |
+| 76.0-80.0 | 0.57 | `######    ` | euphoric, triumphant | percussive, sub-heavy, bright tone, sparse | hard cuts on the felt pulse, punches, shakes; zoom creep/punch with the bass, RGB rumble, drain on dropouts |
+| 80.0-84.0 | 0.26 | `###       ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear, rising (riser/build), sparse | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; speed ramp up, accelerating cuts/strobes, colour drain then slam; cut on words, faces and eyes, text moves on syllables; long holds >= 1.6 s, one move per accent |
+| 84.0-88.0 | 0.32 | `###       ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables |
+| 88.0-92.0 | 0.05 | `          ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear, sparse | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables; long holds >= 1.6 s, one move per accent |
+| 92.0-96.0 | 0.04 | `          ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear, sparse | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables; long holds >= 1.6 s, one move per accent |
+| 96.0-100.0 | 0.18 | `##        ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear, sparse | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables; long holds >= 1.6 s, one move per accent |
+| 100.0-104.0 | 0.04 | `          ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear, rising (riser/build), sparse | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; speed ramp up, accelerating cuts/strobes, colour drain then slam; cut on words, faces and eyes, text moves on syllables; long holds >= 1.6 s, one move per accent |
+| 104.0-108.0 | 0.22 | `##        ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear, rising (riser/build), sparse | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; speed ramp up, accelerating cuts/strobes, colour drain then slam; cut on words, faces and eyes, text moves on syllables; long holds >= 1.6 s, one move per accent |
+| 108.0-112.0 | 0.34 | `###       ` | warm, nostalgic | sustained/pad, no bass, melodic/mid-led: check for vocals by ear | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables |
+| 112.0-116.0 | 0.36 | `####      ` | warm, nostalgic | no bass, melodic/mid-led: check for vocals by ear | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables |
+| 116.0-120.0 | 0.40 | `####      ` | warm, nostalgic | no bass, melodic/mid-led: check for vocals by ear | dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo; cut on words, faces and eyes, text moves on syllables |

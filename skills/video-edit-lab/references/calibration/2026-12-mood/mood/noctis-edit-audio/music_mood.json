@@ -1,0 +1,174 @@
+{
+ "duration": 18.7,
+ "tempo": null,
+ "key": "G minor",
+ "key_corr": 0.62,
+ "key_margin": 0.111,
+ "key_note": "margin < 0.03 = mode uncertain (modal, atonal or 808-only): trust your ear",
+ "arousal": 0.67,
+ "valence_proxy": -0.1,
+ "mood_candidates": [
+  "aggressive",
+  "menacing",
+  "cold confidence"
+ ],
+ "mean_sustain": 0.53,
+ "median_brightness_hz": 3038,
+ "median_low_share": 0.866,
+ "median_onsets_per_s": 4.2,
+ "peak_phrase": [
+  4.0,
+  8.0
+ ],
+ "calmest_phrase": [
+  16.0,
+  18.7
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 4.0,
+   "loud_db": -2.9,
+   "brightness_hz": 2501,
+   "sustain": 0.56,
+   "low_share": 0.889,
+   "air_share": 0.0003,
+   "mid_share": 0.078,
+   "onsets_per_s": 4.5,
+   "mid_onset_ratio": 0.27,
+   "riser_slope": 1.46,
+   "sub_share": 0.466,
+   "flatness": 0.0012,
+   "energy": 0.61,
+   "texture": [
+    "sub-heavy",
+    "rising (riser/build)"
+   ],
+   "arousal": 0.69,
+   "mood": [
+    "aggressive",
+    "menacing"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts",
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam"
+   ]
+  },
+  {
+   "start": 4.0,
+   "end": 8.0,
+   "loud_db": -2.4,
+   "brightness_hz": 3290,
+   "sustain": 0.53,
+   "low_share": 0.886,
+   "air_share": 0.0011,
+   "mid_share": 0.127,
+   "onsets_per_s": 5.0,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 2.75,
+   "sub_share": 0.461,
+   "flatness": 0.003,
+   "energy": 0.79,
+   "texture": [
+    "sub-heavy",
+    "bright tone",
+    "rising (riser/build)"
+   ],
+   "arousal": 0.73,
+   "mood": [
+    "aggressive",
+    "menacing"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts",
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam"
+   ]
+  },
+  {
+   "start": 8.0,
+   "end": 12.0,
+   "loud_db": 2.0,
+   "brightness_hz": 3095,
+   "sustain": 0.53,
+   "low_share": 0.856,
+   "air_share": 0.0009,
+   "mid_share": 0.125,
+   "onsets_per_s": 4.2,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 0.93,
+   "sub_share": 0.533,
+   "flatness": 0.0039,
+   "energy": 0.77,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.67,
+   "mood": [
+    "aggressive",
+    "menacing"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 12.0,
+   "end": 16.0,
+   "loud_db": -2.6,
+   "brightness_hz": 3038,
+   "sustain": 0.55,
+   "low_share": 0.866,
+   "air_share": 0.0009,
+   "mid_share": 0.2,
+   "onsets_per_s": 4.2,
+   "mid_onset_ratio": 0.27,
+   "riser_slope": 0.44,
+   "sub_share": 0.472,
+   "flatness": 0.0051,
+   "energy": 0.61,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.67,
+   "mood": [
+    "aggressive",
+    "menacing"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 16.0,
+   "end": 18.7,
+   "loud_db": -8.3,
+   "brightness_hz": 2527,
+   "sustain": 0.48,
+   "low_share": 0.857,
+   "air_share": 0.0003,
+   "mid_share": 0.093,
+   "onsets_per_s": 0.7,
+   "mid_onset_ratio": 0.3,
+   "riser_slope": -20.55,
+   "sub_share": 0.369,
+   "flatness": 0.0069,
+   "energy": 0.0,
+   "texture": [
+    "sub-heavy",
+    "sparse"
+   ],
+   "arousal": 0.4,
+   "mood": [
+    "brooding",
+    "mysterious"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts",
+    "long holds >= 1.6 s, one move per accent"
+   ]
+  }
+ ],
+ "note": "Candidates from numbers. Confirm the mood and the vocal sections by ear; write the final vibe sentence yourself."
+}

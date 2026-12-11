@@ -1,0 +1,881 @@
+{
+ "duration": 120.0,
+ "tempo": null,
+ "key": "F major",
+ "key_corr": 0.61,
+ "key_margin": 0.01,
+ "key_note": "margin < 0.03 = mode uncertain (modal, atonal or 808-only): trust your ear",
+ "arousal": 0.68,
+ "valence_proxy": 0.25,
+ "mood_candidates": [
+  "euphoric",
+  "triumphant",
+  "playful"
+ ],
+ "mean_sustain": 0.61,
+ "median_brightness_hz": 3261,
+ "median_low_share": 0.883,
+ "median_onsets_per_s": 4.2,
+ "peak_phrase": [
+  36.0,
+  40.0
+ ],
+ "calmest_phrase": [
+  0.0,
+  4.0
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 4.0,
+   "loud_db": -16.3,
+   "brightness_hz": 1802,
+   "sustain": 0.87,
+   "low_share": 0.032,
+   "air_share": 0.0002,
+   "mid_share": 0.402,
+   "onsets_per_s": 0.8,
+   "mid_onset_ratio": 0.35,
+   "riser_slope": -0.03,
+   "sub_share": 0.001,
+   "flatness": 0.0056,
+   "energy": 0.0,
+   "texture": [
+    "sustained/pad",
+    "no bass",
+    "sparse"
+   ],
+   "arousal": 0.08,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo",
+    "long holds >= 1.6 s, one move per accent"
+   ]
+  },
+  {
+   "start": 4.0,
+   "end": 8.0,
+   "loud_db": -1.2,
+   "brightness_hz": 1773,
+   "sustain": 0.86,
+   "low_share": 0.036,
+   "air_share": 0.0002,
+   "mid_share": 0.353,
+   "onsets_per_s": 1.0,
+   "mid_onset_ratio": 0.31,
+   "riser_slope": -1.86,
+   "sub_share": 0.001,
+   "flatness": 0.0046,
+   "energy": 0.43,
+   "texture": [
+    "sustained/pad",
+    "no bass",
+    "sparse"
+   ],
+   "arousal": 0.1,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo"
+   ]
+  },
+  {
+   "start": 8.0,
+   "end": 12.0,
+   "loud_db": -0.1,
+   "brightness_hz": 3040,
+   "sustain": 0.63,
+   "low_share": 0.904,
+   "air_share": 0.0004,
+   "mid_share": 0.061,
+   "onsets_per_s": 4.2,
+   "mid_onset_ratio": 0.23,
+   "riser_slope": -0.53,
+   "sub_share": 0.463,
+   "flatness": 0.0013,
+   "energy": 0.76,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.67,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 12.0,
+   "end": 16.0,
+   "loud_db": -0.2,
+   "brightness_hz": 3170,
+   "sustain": 0.61,
+   "low_share": 0.894,
+   "air_share": 0.0005,
+   "mid_share": 0.067,
+   "onsets_per_s": 4.8,
+   "mid_onset_ratio": 0.23,
+   "riser_slope": 0.67,
+   "sub_share": 0.459,
+   "flatness": 0.0017,
+   "energy": 0.79,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.71,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 16.0,
+   "end": 20.0,
+   "loud_db": -0.1,
+   "brightness_hz": 3545,
+   "sustain": 0.57,
+   "low_share": 0.877,
+   "air_share": 0.0018,
+   "mid_share": 0.136,
+   "onsets_per_s": 4.2,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": -1.4,
+   "sub_share": 0.456,
+   "flatness": 0.0048,
+   "energy": 0.78,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.68,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 20.0,
+   "end": 24.0,
+   "loud_db": -0.1,
+   "brightness_hz": 3238,
+   "sustain": 0.56,
+   "low_share": 0.874,
+   "air_share": 0.0011,
+   "mid_share": 0.193,
+   "onsets_per_s": 4.8,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": 0.26,
+   "sub_share": 0.441,
+   "flatness": 0.0037,
+   "energy": 0.8,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.72,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 24.0,
+   "end": 28.0,
+   "loud_db": -0.2,
+   "brightness_hz": 3243,
+   "sustain": 0.56,
+   "low_share": 0.871,
+   "air_share": 0.0011,
+   "mid_share": 0.191,
+   "onsets_per_s": 4.2,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": -0.65,
+   "sub_share": 0.45,
+   "flatness": 0.0046,
+   "energy": 0.77,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.67,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 28.0,
+   "end": 32.0,
+   "loud_db": -0.3,
+   "brightness_hz": 2910,
+   "sustain": 0.64,
+   "low_share": 0.799,
+   "air_share": 0.0012,
+   "mid_share": 0.149,
+   "onsets_per_s": 5.0,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": -0.81,
+   "sub_share": 0.089,
+   "flatness": 0.0035,
+   "energy": 0.79,
+   "texture": [
+    "sub-heavy"
+   ],
+   "arousal": 0.73,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 32.0,
+   "end": 36.0,
+   "loud_db": -0.2,
+   "brightness_hz": 3322,
+   "sustain": 0.57,
+   "low_share": 0.883,
+   "air_share": 0.0011,
+   "mid_share": 0.143,
+   "onsets_per_s": 4.8,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": -0.27,
+   "sub_share": 0.445,
+   "flatness": 0.0038,
+   "energy": 0.8,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.72,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 36.0,
+   "end": 40.0,
+   "loud_db": 0.2,
+   "brightness_hz": 3243,
+   "sustain": 0.51,
+   "low_share": 0.894,
+   "air_share": 0.001,
+   "mid_share": 0.175,
+   "onsets_per_s": 5.8,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": 0.21,
+   "sub_share": 0.457,
+   "flatness": 0.0043,
+   "energy": 0.86,
+   "texture": [
+    "percussive",
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.79,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "hard cuts on the felt pulse, punches, shakes",
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 40.0,
+   "end": 44.0,
+   "loud_db": 0.0,
+   "brightness_hz": 3280,
+   "sustain": 0.54,
+   "low_share": 0.892,
+   "air_share": 0.001,
+   "mid_share": 0.157,
+   "onsets_per_s": 5.2,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": 0.76,
+   "sub_share": 0.468,
+   "flatness": 0.0037,
+   "energy": 0.82,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.75,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 44.0,
+   "end": 48.0,
+   "loud_db": -0.2,
+   "brightness_hz": 3406,
+   "sustain": 0.55,
+   "low_share": 0.89,
+   "air_share": 0.0011,
+   "mid_share": 0.11,
+   "onsets_per_s": 5.0,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": 0.17,
+   "sub_share": 0.46,
+   "flatness": 0.0025,
+   "energy": 0.81,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.73,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 48.0,
+   "end": 52.0,
+   "loud_db": -0.2,
+   "brightness_hz": 3488,
+   "sustain": 0.55,
+   "low_share": 0.886,
+   "air_share": 0.0015,
+   "mid_share": 0.14,
+   "onsets_per_s": 5.2,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": -0.07,
+   "sub_share": 0.451,
+   "flatness": 0.0052,
+   "energy": 0.83,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.75,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 52.0,
+   "end": 56.0,
+   "loud_db": -0.1,
+   "brightness_hz": 3706,
+   "sustain": 0.55,
+   "low_share": 0.883,
+   "air_share": 0.0019,
+   "mid_share": 0.095,
+   "onsets_per_s": 5.2,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": 0.89,
+   "sub_share": 0.45,
+   "flatness": 0.0051,
+   "energy": 0.83,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.76,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 56.0,
+   "end": 60.0,
+   "loud_db": -0.3,
+   "brightness_hz": 3426,
+   "sustain": 0.61,
+   "low_share": 0.861,
+   "air_share": 0.0014,
+   "mid_share": 0.122,
+   "onsets_per_s": 4.8,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": -0.63,
+   "sub_share": 0.454,
+   "flatness": 0.0049,
+   "energy": 0.8,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.72,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 60.0,
+   "end": 64.0,
+   "loud_db": -0.2,
+   "brightness_hz": 3137,
+   "sustain": 0.58,
+   "low_share": 0.876,
+   "air_share": 0.001,
+   "mid_share": 0.139,
+   "onsets_per_s": 5.5,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": -1.14,
+   "sub_share": 0.4,
+   "flatness": 0.0031,
+   "energy": 0.83,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.77,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 64.0,
+   "end": 68.0,
+   "loud_db": 0.1,
+   "brightness_hz": 3543,
+   "sustain": 0.57,
+   "low_share": 0.896,
+   "air_share": 0.0013,
+   "mid_share": 0.116,
+   "onsets_per_s": 5.0,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": -0.17,
+   "sub_share": 0.456,
+   "flatness": 0.0035,
+   "energy": 0.82,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.74,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 68.0,
+   "end": 72.0,
+   "loud_db": 0.1,
+   "brightness_hz": 4000,
+   "sustain": 0.53,
+   "low_share": 0.895,
+   "air_share": 0.0022,
+   "mid_share": 0.082,
+   "onsets_per_s": 4.0,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": -0.49,
+   "sub_share": 0.465,
+   "flatness": 0.0059,
+   "energy": 0.79,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.67,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 72.0,
+   "end": 76.0,
+   "loud_db": -0.2,
+   "brightness_hz": 2804,
+   "sustain": 0.67,
+   "low_share": 0.031,
+   "air_share": 0.003,
+   "mid_share": 0.424,
+   "onsets_per_s": 2.5,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 4.16,
+   "sub_share": 0.003,
+   "flatness": 0.011,
+   "energy": 0.57,
+   "texture": [
+    "no bass",
+    "rising (riser/build)",
+    "sparse"
+   ],
+   "arousal": 0.23,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam"
+   ]
+  },
+  {
+   "start": 76.0,
+   "end": 80.0,
+   "loud_db": -11.3,
+   "brightness_hz": 3182,
+   "sustain": 0.74,
+   "low_share": 0.009,
+   "air_share": 0.0102,
+   "mid_share": 0.417,
+   "onsets_per_s": 1.5,
+   "mid_onset_ratio": 0.26,
+   "riser_slope": 1.24,
+   "sub_share": 0.001,
+   "flatness": 0.0366,
+   "energy": 0.32,
+   "texture": [
+    "no bass",
+    "bright tone",
+    "rising (riser/build)",
+    "sparse"
+   ],
+   "arousal": 0.2,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo",
+    "speed ramp up, accelerating cuts/strobes, colour drain then slam",
+    "long holds >= 1.6 s, one move per accent"
+   ]
+  },
+  {
+   "start": 80.0,
+   "end": 84.0,
+   "loud_db": -12.3,
+   "brightness_hz": 2785,
+   "sustain": 0.71,
+   "low_share": 0.012,
+   "air_share": 0.0088,
+   "mid_share": 0.481,
+   "onsets_per_s": 1.2,
+   "mid_onset_ratio": 0.28,
+   "riser_slope": 0.13,
+   "sub_share": 0.001,
+   "flatness": 0.0273,
+   "energy": 0.26,
+   "texture": [
+    "no bass",
+    "sparse"
+   ],
+   "arousal": 0.17,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo",
+    "long holds >= 1.6 s, one move per accent"
+   ]
+  },
+  {
+   "start": 84.0,
+   "end": 88.0,
+   "loud_db": -10.8,
+   "brightness_hz": 2802,
+   "sustain": 0.72,
+   "low_share": 0.007,
+   "air_share": 0.0092,
+   "mid_share": 0.44,
+   "onsets_per_s": 2.0,
+   "mid_onset_ratio": 0.27,
+   "riser_slope": 0.76,
+   "sub_share": 0.001,
+   "flatness": 0.0285,
+   "energy": 0.34,
+   "texture": [
+    "no bass",
+    "sparse"
+   ],
+   "arousal": 0.23,
+   "mood": [
+    "warm",
+    "nostalgic"
+   ],
+   "suggest": [
+    "dissolve, luma reveal/hide, whiteout, slow push-in, slow-mo",
+    "long holds >= 1.6 s, one move per accent"
+   ]
+  },
+  {
+   "start": 88.0,
+   "end": 92.0,
+   "loud_db": -0.3,
+   "brightness_hz": 3362,
+   "sustain": 0.56,
+   "low_share": 0.9,
+   "air_share": 0.0012,
+   "mid_share": 0.175,
+   "onsets_per_s": 3.5,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": 0.84,
+   "sub_share": 0.544,
+   "flatness": 0.0036,
+   "energy": 0.74,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.62,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 92.0,
+   "end": 96.0,
+   "loud_db": -0.3,
+   "brightness_hz": 3235,
+   "sustain": 0.58,
+   "low_share": 0.898,
+   "air_share": 0.0011,
+   "mid_share": 0.172,
+   "onsets_per_s": 3.8,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": 0.45,
+   "sub_share": 0.546,
+   "flatness": 0.0034,
+   "energy": 0.75,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.64,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 96.0,
+   "end": 100.0,
+   "loud_db": -0.4,
+   "brightness_hz": 3417,
+   "sustain": 0.58,
+   "low_share": 0.894,
+   "air_share": 0.0015,
+   "mid_share": 0.178,
+   "onsets_per_s": 4.2,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": -0.8,
+   "sub_share": 0.527,
+   "flatness": 0.0044,
+   "energy": 0.77,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.68,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 100.0,
+   "end": 104.0,
+   "loud_db": -0.4,
+   "brightness_hz": 3177,
+   "sustain": 0.63,
+   "low_share": 0.872,
+   "air_share": 0.0009,
+   "mid_share": 0.163,
+   "onsets_per_s": 4.2,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": 0.83,
+   "sub_share": 0.538,
+   "flatness": 0.0041,
+   "energy": 0.76,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.67,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 104.0,
+   "end": 108.0,
+   "loud_db": -0.5,
+   "brightness_hz": 3637,
+   "sustain": 0.57,
+   "low_share": 0.883,
+   "air_share": 0.0021,
+   "mid_share": 0.126,
+   "onsets_per_s": 4.2,
+   "mid_onset_ratio": 0.24,
+   "riser_slope": -1.13,
+   "sub_share": 0.317,
+   "flatness": 0.005,
+   "energy": 0.78,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.68,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 108.0,
+   "end": 112.0,
+   "loud_db": -0.2,
+   "brightness_hz": 3845,
+   "sustain": 0.52,
+   "low_share": 0.898,
+   "air_share": 0.0023,
+   "mid_share": 0.143,
+   "onsets_per_s": 3.5,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": -0.42,
+   "sub_share": 0.563,
+   "flatness": 0.0081,
+   "energy": 0.75,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.63,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 112.0,
+   "end": 116.0,
+   "loud_db": -0.0,
+   "brightness_hz": 3736,
+   "sustain": 0.53,
+   "low_share": 0.902,
+   "air_share": 0.0018,
+   "mid_share": 0.125,
+   "onsets_per_s": 4.2,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": 0.13,
+   "sub_share": 0.572,
+   "flatness": 0.0061,
+   "energy": 0.79,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.68,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  },
+  {
+   "start": 116.0,
+   "end": 120.0,
+   "loud_db": -0.3,
+   "brightness_hz": 3993,
+   "sustain": 0.52,
+   "low_share": 0.898,
+   "air_share": 0.0027,
+   "mid_share": 0.112,
+   "onsets_per_s": 3.8,
+   "mid_onset_ratio": 0.25,
+   "riser_slope": 0.61,
+   "sub_share": 0.545,
+   "flatness": 0.0064,
+   "energy": 0.77,
+   "texture": [
+    "sub-heavy",
+    "bright tone"
+   ],
+   "arousal": 0.66,
+   "mood": [
+    "euphoric",
+    "triumphant"
+   ],
+   "suggest": [
+    "zoom creep/punch with the bass, RGB rumble, drain on dropouts"
+   ]
+  }
+ ],
+ "note": "Candidates from numbers. Confirm the mood and the vocal sections by ear; write the final vibe sentence yourself."
+}

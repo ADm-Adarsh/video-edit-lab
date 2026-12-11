@@ -1,0 +1,1827 @@
+{
+ "fps": 60,
+ "size": [
+  1920,
+  1080
+ ],
+ "duration": 56.0,
+ "sources": {
+  "A": "/home/claude/luffy/work/A.mp4",
+  "M": "/home/claude/luffy/work/M.mp4",
+  "B": "/home/claude/luffy/work/B.mp4",
+  "G": "/home/claude/luffy/work/G.mp4"
+ },
+ "intro": {
+  "file": "/home/claude/luffy/build/v11/intro.mp4",
+  "frames": 500
+ },
+ "phrases": [
+  8.35,
+  11.3334,
+  14.3,
+  17.2667,
+  20.25,
+  23.2526,
+  26.2334,
+  29.2167,
+  32.2,
+  35.1667,
+  38.1667,
+  41.1334,
+  44.1167,
+  47.1,
+  47.85,
+  48.5834,
+  49.3334,
+  50.0834
+ ],
+ "break": 61.0,
+ "sections": [
+  {
+   "from": 8.333,
+   "to": 11.3167,
+   "gain": 0.6
+  },
+  {
+   "from": 11.3167,
+   "to": 14.2833,
+   "gain": 0.85
+  },
+  {
+   "from": 24.726,
+   "to": 26.2167,
+   "gain": 0.5
+  },
+  {
+   "from": 26.2167,
+   "to": 28.83,
+   "gain": 0.7
+  },
+  {
+   "from": 35.7167,
+   "to": 38.15,
+   "gain": 0.5
+  },
+  {
+   "from": 50.966699999999996,
+   "to": 60,
+   "gain": 0.4
+  }
+ ],
+ "slots": [
+  {
+   "t": 0.0,
+   "src": "black",
+   "t0": 0,
+   "exact": true
+  },
+  {
+   "t": 8.3333,
+   "src": "A",
+   "t0": 4.76,
+   "exact": true,
+   "cam": {
+    "y": [
+     -40,
+     30
+    ],
+    "z": [
+     1.06,
+     1.02
+    ],
+    "ease": "sine_drift"
+   },
+   "bridge": {
+    "kind": "none",
+    "why": "black slot: land with a hard cut + punch"
+   }
+  },
+  {
+   "t": 9.3333,
+   "src": "A",
+   "t0": 31.843,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.15 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.183 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 9.85,
+   "src": "A",
+   "t0": 30.593,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 30,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.05 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 0.633 s -> settle 30 f"
+   }
+  },
+  {
+   "t": 10.88,
+   "src": "black",
+   "t0": 0,
+   "exact": true,
+   "bridge": {
+    "kind": "none",
+    "why": "black slot: land with a hard cut + punch"
+   }
+  },
+  {
+   "t": 11.3167,
+   "src": "A",
+   "t0": 7.71,
+   "exact": true,
+   "bridge": {
+    "kind": "none",
+    "why": "black slot: land with a hard cut + punch"
+   }
+  },
+  {
+   "t": 12.1667,
+   "src": "A",
+   "t0": 13.243,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.02,
+     0.98,
+     0.08,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0 s -> handles [0.02, 0.98, 0.08, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 13.1667,
+   "src": "A",
+   "t0": 11.777,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.2167 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 13.6167,
+   "src": "A",
+   "t0": 3.943,
+   "exact": true,
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "ease": "riser_in"
+   },
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1167 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 13.95,
+   "src": "A",
+   "t0": 124.093,
+   "exact": true,
+   "cam": {
+    "z": [
+     1.06,
+     1.16
+    ]
+   },
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1167 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 14.2833,
+   "src": "M",
+   "t0": 5.61,
+   "exact": true,
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.15 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 15.0382,
+   "src": "M",
+   "t0": 33.11,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 15.7835,
+   "src": "M",
+   "t0": 8.11,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.024,
+     0.969,
+     0.089,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0167 s -> handles [0.024, 0.969, 0.089, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 16.55,
+   "src": "M",
+   "t0": 26.61,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.034,
+     0.943,
+     0.113,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0333 s -> handles [0.034, 0.943, 0.113, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 16.9013,
+   "src": "A",
+   "t0": 103.027,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.05 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 17.25,
+   "src": "A",
+   "t0": 97.327,
+   "exact": true,
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 18.7833,
+   "src": "A",
+   "t0": 81.5,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     0,
+     1
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.2 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f | v9: whip -> push (vertical whip mirrored into a kaleidoscope smear) | v9b: push -> zoom (vertical push still mirrored at the frame edge)"
+   }
+  },
+  {
+   "t": 19.5097,
+   "src": "A",
+   "t0": 2.71,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.2167 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 19.8823,
+   "src": "A",
+   "t0": 95.993,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0833 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 20.2333,
+   "src": "M",
+   "t0": 28.11,
+   "exact": true,
+   "speed": [
+    [
+     0,
+     0.85
+    ],
+    [
+     1,
+     0.85
+    ]
+   ],
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.024,
+     0.969,
+     0.089,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0167 s -> handles [0.024, 0.969, 0.089, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 21.7454,
+   "src": "M",
+   "t0": 29.61,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1667 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 22.4906,
+   "src": "M",
+   "t0": 39.61,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 22.8667,
+   "src": "A",
+   "t0": 41.727,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1333 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 23.2359,
+   "src": "A",
+   "t0": 111.21,
+   "exact": true,
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0667 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 23.9811,
+   "src": "A",
+   "t0": 44.027,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.2167 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 24.7263,
+   "src": "B",
+   "t0": 27.304,
+   "exact": true,
+   "chapter": {
+    "name": "red_chapter",
+    "amount": 0.7
+   },
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.05 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 25.4833,
+   "src": "A",
+   "t0": 88.527,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1333 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 26.2167,
+   "src": "B",
+   "t0": 35.762,
+   "exact": true,
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "ease": "sine_drift"
+   },
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0833 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 27.7,
+   "src": "B",
+   "t0": 20.931,
+   "exact": true,
+   "cam": {
+    "z": [
+     1.02,
+     1.08
+    ]
+   },
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.02,
+     0.98,
+     0.08,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0 s -> handles [0.02, 0.98, 0.08, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 28.4667,
+   "src": "B",
+   "t0": 17.277,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0833 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 28.8333,
+   "src": "A",
+   "t0": 66.243,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1333 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 29.0167,
+   "src": "A",
+   "t0": 58.427,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.02,
+     0.98,
+     0.08,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0 s -> handles [0.02, 0.98, 0.08, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 29.2,
+   "src": "B",
+   "t0": 1.05,
+   "exact": true,
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1333 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 29.943,
+   "src": "A",
+   "t0": 64.41,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1667 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 30.6883,
+   "src": "A",
+   "t0": 104.26,
+   "exact": true,
+   "speed": [
+    [
+     0,
+     0.8
+    ],
+    [
+     1,
+     0.8
+    ]
+   ],
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.15 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 31.45,
+   "src": "A",
+   "t0": 91.91,
+   "exact": true,
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     0,
+     1
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.12,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0667 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f | v9: whip -> push (vertical whip mirrored into a kaleidoscope smear) | v9b: push -> zoom (vertical push still mirrored at the frame edge) | zoom-out still revealed mirrored edges -> punch-in"
+   }
+  },
+  {
+   "t": 31.6167,
+   "src": "A",
+   "t0": 92.577,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.024,
+     0.969,
+     0.089,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0167 s -> handles [0.024, 0.969, 0.089, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 31.8167,
+   "src": "A",
+   "t0": 105.093,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0833 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 32.0,
+   "src": "A",
+   "t0": 113.877,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0667 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 32.1833,
+   "src": "A",
+   "t0": 122.76,
+   "exact": true,
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1667 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 32.924,
+   "src": "A",
+   "t0": 93.527,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.05 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 33.6833,
+   "src": "B",
+   "t0": 29.89,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.25 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 34.2333,
+   "src": "A",
+   "t0": 127.827,
+   "exact": true,
+   "speed": [
+    [
+     0,
+     0.8
+    ],
+    [
+     1,
+     0.8
+    ]
+   ],
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 34.8,
+   "src": "B",
+   "t0": 10.821,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.024,
+     0.969,
+     0.089,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0167 s -> handles [0.024, 0.969, 0.089, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 34.9833,
+   "src": "M",
+   "t0": 38.11,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.024,
+     0.969,
+     0.089,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0167 s -> handles [0.024, 0.969, 0.089, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 35.15,
+   "src": "A",
+   "t0": 19.06,
+   "exact": true,
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1667 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 35.7167,
+   "src": "G",
+   "t0": 120.3,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0667 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 36.4667,
+   "src": "G",
+   "t0": 125.5,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0667 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 37.0167,
+   "src": "G",
+   "t0": 129.05,
+   "exact": true,
+   "cam": {
+    "z": [
+     1.0,
+     1.16
+    ],
+    "ease": "riser_in"
+   },
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1167 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 38.15,
+   "src": "G",
+   "t0": 3.25,
+   "exact": true,
+   "look": {
+    "shockwave": true
+   },
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1333 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 39.1333,
+   "src": "G",
+   "t0": 35.727,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.05 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 39.5167,
+   "src": "G",
+   "t0": 6.743,
+   "exact": true,
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     0,
+     1
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.12,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.05 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f | v9: whip -> push (vertical whip mirrored into a kaleidoscope smear) | v9b: push -> zoom (vertical push still mirrored at the frame edge) | zoom-out still revealed mirrored edges -> punch-in"
+   }
+  },
+  {
+   "t": 40.35,
+   "src": "G",
+   "t0": 26.777,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.02,
+     0.98,
+     0.08,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0 s -> handles [0.02, 0.98, 0.08, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 40.5,
+   "src": "G",
+   "t0": 72.077,
+   "exact": true,
+   "eyes": {
+    "auto": "red",
+    "color": [
+     40,
+     40,
+     255
+    ],
+    "radius": 22
+   }
+  },
+  {
+   "t": 42.1167,
+   "src": "G",
+   "t0": 74.493,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.02,
+     0.98,
+     0.08,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0 s -> handles [0.02, 0.98, 0.08, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 42.3667,
+   "src": "G",
+   "t0": 86.843,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1167 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 42.6167,
+   "src": "G",
+   "t0": 9.66,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0833 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 43.5,
+   "src": "G",
+   "t0": 62.427,
+   "exact": true
+  },
+  {
+   "t": 44.8478,
+   "src": "M",
+   "t0": 11.61,
+   "exact": true,
+   "bridge": {
+    "kind": "push",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.14,
+    "out": "expo_in",
+    "in": [
+     0.034,
+     0.943,
+     0.113,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0333 s -> handles [0.034, 0.943, 0.113, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 45.7333,
+   "src": "G",
+   "t0": 170.627,
+   "exact": true,
+   "bridge": {
+    "kind": "zoom",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1167 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 46.4667,
+   "src": "G",
+   "t0": 167.643,
+   "exact": true
+  },
+  {
+   "t": 47.8333,
+   "src": "G",
+   "t0": 140.377,
+   "exact": true,
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.2 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 48.5667,
+   "src": "G",
+   "t0": 96.243,
+   "exact": true,
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     -1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.0667 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 49.3167,
+   "src": "G",
+   "t0": 42.61,
+   "exact": true,
+   "bridge": {
+    "kind": "punch",
+    "dir": [
+     1,
+     0
+    ],
+    "fo": 8,
+    "fi": 48,
+    "amp": 0.18,
+    "out": "expo_in",
+    "in": [
+     0.1,
+     0.85,
+     0.2,
+     1.0
+    ],
+    "yaw": 6,
+    "why": "attack 0.1833 s -> handles [0.1, 0.85, 0.2, 1.0]; decay 1.5 s -> settle 48 f"
+   }
+  },
+  {
+   "t": 50.0667,
+   "src": "G",
+   "t0": 137.243,
+   "exact": true,
+   "speed": [
+    [
+     0,
+     0.49
+    ],
+    [
+     1,
+     0.49
+    ]
+   ],
+   "out": {
+    "type": "luma_hide",
+    "frames": 40
+   }
+  }
+ ],
+ "cues": {
+  "accents": [
+   11.3167,
+   12.1667,
+   13.1667,
+   13.6167,
+   14.2833,
+   17.25,
+   17.55,
+   18.7833,
+   20.2333,
+   23.0667,
+   26.2167,
+   27.7,
+   27.9,
+   28.2833,
+   28.4667,
+   28.6333,
+   28.8333,
+   29.0167,
+   29.2,
+   30.8833,
+   31.45,
+   31.6167,
+   31.8167,
+   32.0,
+   32.1833,
+   34.2333,
+   34.8,
+   34.9833,
+   35.15,
+   35.35,
+   35.7167,
+   35.9167,
+   36.4667,
+   36.6667,
+   37.0167,
+   37.4833,
+   37.5833,
+   37.7833,
+   38.15,
+   39.1333,
+   39.5167,
+   40.5,
+   40.6333,
+   40.75,
+   40.8667,
+   41.1167,
+   42.1167,
+   42.25,
+   42.3667,
+   43.5,
+   44.1,
+   45.7333,
+   46.4667,
+   46.7167,
+   47.0833,
+   47.8333,
+   48.1,
+   48.5667,
+   49.3167,
+   50.0667
+  ],
+  "melody_turns": [],
+  "extra_landings": [],
+  "disable": [
+   "shakes",
+   "flares"
+  ]
+ },
+ "bursts": [
+  {
+   "t": 14.299966666666668,
+   "dur": 0.9,
+   "kind": "cross",
+   "center": [
+    0.5,
+    0.45
+   ],
+   "color": [
+    60,
+    190,
+    255
+   ]
+  },
+  {
+   "t": 38.166666666666664,
+   "dur": 1.1,
+   "kind": "cross",
+   "center": [
+    0.5,
+    0.42
+   ],
+   "color": [
+    200,
+    235,
+    255
+   ]
+  },
+  {
+   "t": 41.13336666666667,
+   "dur": 0.32,
+   "kind": "radial",
+   "center": [
+    0.5,
+    0.42
+   ],
+   "color": [
+    40,
+    40,
+    230
+   ]
+  },
+  {
+   "t": 47.09996666666667,
+   "dur": 0.32,
+   "kind": "radial",
+   "center": [
+    0.5,
+    0.4
+   ],
+   "color": [
+    40,
+    40,
+    230
+   ]
+  },
+  {
+   "t": 44.11666666666667,
+   "dur": 0.35,
+   "kind": "radial",
+   "center": [
+    0.5,
+    0.45
+   ],
+   "color": [
+    60,
+    190,
+    255
+   ]
+  },
+  {
+   "t": 50.08336666666666,
+   "dur": 1.3,
+   "kind": "cross",
+   "center": [
+    0.5,
+    0.3
+   ],
+   "color": [
+    200,
+    235,
+    255
+   ]
+  }
+ ],
+ "texture": {
+  "grain": 0.4,
+  "dust": false,
+  "bloom": 0.3,
+  "vignette": 1.0
+ },
+ "sfx": false,
+ "motion": "v2",
+ "motion_family": "euphoric"
+}

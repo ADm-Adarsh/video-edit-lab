@@ -1,0 +1,243 @@
+{
+ "sub-heavy": {
+  "feature": "low_share",
+  "op": ">=",
+  "current": 0.45,
+  "ba_now": 0.698,
+  "best": 0.4016,
+  "ba_best": 0.701,
+  "ref_pos": 99,
+  "ref_tracks": 11,
+  "move": false,
+  "reference": [
+   "clap",
+   "heavy sub bass, 808 bass",
+   2.0
+  ]
+ },
+ "no bass": {
+  "feature": "low_share",
+  "op": "<",
+  "current": 0.05,
+  "ba_now": 0.567,
+  "best": 0.1352,
+  "ba_best": 0.807,
+  "ref_pos": 16,
+  "ref_tracks": 6,
+  "move": true,
+  "reference": [
+   "clapneg",
+   "heavy sub bass, 808 bass",
+   0.0
+  ]
+ },
+ "bright hats/air": {
+  "feature": "air_share",
+  "op": ">=",
+  "current": 0.015,
+  "ba_now": NaN,
+  "best": 0.015,
+  "ba_best": NaN,
+  "ref_pos": 0,
+  "ref_tracks": 0,
+  "move": false,
+  "reference": [
+   "ast",
+   [
+    "Hi-hat",
+    "Cymbal"
+   ],
+   10
+  ]
+ },
+ "dark/warm tone": {
+  "feature": "brightness_hz",
+  "op": "<",
+  "current": 1500,
+  "ba_now": 0.472,
+  "best": 3238.12,
+  "ba_best": 0.549,
+  "ref_pos": 30,
+  "ref_tracks": 8,
+  "move": false,
+  "reference": [
+   "clap",
+   "dark warm muffled music",
+   2.0
+  ]
+ },
+ "bright tone": {
+  "feature": "brightness_hz",
+  "op": ">",
+  "current": 3000,
+  "ba_now": 0.532,
+  "best": 4312.1,
+  "ba_best": 0.577,
+  "ref_pos": 8,
+  "ref_tracks": 3,
+  "move": false,
+  "reference": [
+   "clap",
+   "bright crisp shimmering music",
+   2.0
+  ]
+ },
+ "vocals (mid-led)": {
+  "feature": "mid_share",
+  "op": ">=",
+  "current": 0.7,
+  "ba_now": 0.554,
+  "best": 0.6454,
+  "ba_best": 0.585,
+  "ref_pos": 117,
+  "ref_tracks": 10,
+  "move": false,
+  "reference": [
+   "ast",
+   [
+    "Singing",
+    "Female singing",
+    "Male singing",
+    "Speech",
+    "Rapping",
+    "Vocal music",
+    "Choir"
+   ],
+   10
+  ]
+ },
+ "percussive": {
+  "feature": "sustain",
+  "op": "<=",
+  "current": -0.06,
+  "ba_now": 0.553,
+  "best": 0.075,
+  "ba_best": 0.588,
+  "ref_pos": 21,
+  "ref_tracks": 9,
+  "move": false,
+  "reference": [
+   "ast",
+   [
+    "Drum",
+    "Drum kit",
+    "Drum machine",
+    "Snare drum",
+    "Bass drum"
+   ],
+   10
+  ]
+ },
+ "sustained/pad": {
+  "feature": "sustain",
+  "op": ">=",
+  "current": 0.75,
+  "ba_now": 0.72,
+  "best": 0.65,
+  "ba_best": 0.753,
+  "ref_pos": 19,
+  "ref_tracks": 6,
+  "move": false,
+  "reference": [
+   "ast",
+   [
+    "Ambient music",
+    "Synthesizer",
+    "Orchestra",
+    "Piano"
+   ],
+   10
+  ]
+ },
+ "near-silent": {
+  "feature": "loud_db",
+  "op": "<",
+  "current": -22,
+  "ba_now": 0.996,
+  "best": -19.764,
+  "ba_best": 0.992,
+  "ref_pos": 2,
+  "ref_tracks": 2,
+  "move": false,
+  "reference": [
+   "ast",
+   [
+    "Silence"
+   ],
+   10
+  ]
+ },
+ "busy": {
+  "feature": "onsets_per_s",
+  "op": ">=",
+  "current": 7,
+  "ba_now": 0.498,
+  "best": 4.5,
+  "ba_best": 0.768,
+  "ref_pos": 55,
+  "ref_tracks": 8,
+  "move": true,
+  "reference": [
+   "clap",
+   "busy fast dense drums",
+   2.0
+  ]
+ },
+ "sparse": {
+  "feature": "onsets_per_s",
+  "op": "<=",
+  "current": 2.5,
+  "ba_now": NaN,
+  "best": 2.5,
+  "ba_best": NaN,
+  "ref_pos": 0,
+  "ref_tracks": 0,
+  "move": false,
+  "reference": [
+   "clap",
+   "sparse slow minimal music",
+   2.0
+  ]
+ },
+ "rising": {
+  "feature": "riser_slope",
+  "op": ">",
+  "current": 1.0,
+  "ba_now": 0.74,
+  "best": 0.8343,
+  "ba_best": 0.889,
+  "ref_pos": 3,
+  "ref_tracks": 2,
+  "move": false,
+  "reference": [
+   "clap",
+   "rising build-up riser before a drop",
+   2.0
+  ]
+ },
+ "high arousal": {
+  "feature": "arousal",
+  "op": ">=",
+  "current": 0.55,
+  "ba_now": 0.824,
+  "best": 0.54,
+  "ba_best": 0.826,
+  "ref_pos": 144,
+  "ref_tracks": 13,
+  "move": false,
+  "reference": [
+   "ast_diff",
+   [
+    [
+     "Exciting music",
+     "Angry music"
+    ],
+    [
+     "Tender music",
+     "Sad music"
+    ]
+   ],
+   0.0
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+  "_doc": "Video Edit Lab motion curves (v1.4.0). Value curves as cubic-bezier [x1,y1,x2,y2] (same numbers as CSS / After Effects). Read by scripts/motion.py; edit or add rows here, not in code. See references/guides/motion-graphs.md.",
+  "curves": {
+    "linear":        [0.00, 0.00, 1.00, 1.00],
+    "sine_drift":    [0.45, 0.00, 0.55, 1.00],
+    "snap_glide":    [0.05, 0.90, 0.15, 1.00],
+    "razor_snap":    [0.02, 0.98, 0.08, 1.00],
+    "suction":       [0.85, 0.00, 0.95, 0.10],
+    "riser_in":      [0.80, 0.00, 1.00, 0.20],
+    "seam_bridge":   [0.90, 0.00, 0.10, 1.00],
+    "recoil":        [0.22, 1.35, 0.36, 1.00],
+    "long_glide":    [0.10, 0.85, 0.20, 1.00],
+    "expo_out":      [0.16, 1.00, 0.30, 1.00],
+    "expo_in":       [0.70, 0.00, 0.84, 0.00],
+    "expo_in_out":   [0.85, 0.00, 0.15, 1.00],
+    "overshoot_pop": [0.34, 1.56, 0.64, 1.00],
+    "soft_io":       [0.45, 0.00, 0.55, 1.00]
+  },
+  "audio_coupling": {
+    "_doc": "Attack (onset -> peak) sets how steep the arrival is; decay (peak -> -12 dB) sets how long the settle glides.",
+    "sharp_attack_s": 0.010, "soft_attack_s": 0.060,
+    "sharp_curve": "razor_snap", "soft_curve": "snap_glide", "swell_curve": "long_glide",
+    "settle_frames_min": 6, "settle_frames_max": 48, "settle_per_decay_s": 0.8,
+    "bass_scale_gain": 0.04
+  },
+  "blur": {"_doc": "learnings 2026-11-22: blur only above 7 px/frame, 0.8 x velocity, max 32 px at 1080p (shakes); inside a bridge (transition) 0.35 x velocity up to 110 px so whips smear instead of strobing", "min_px": 7, "gain": 0.8, "max_px": 32, "bridge_gain": 0.35, "bridge_max_px": 110},
+  "families": {
+    "_doc": "Motion defaults per mood family (playbook section 6). The style profile picks a family; persona presets tweak wobble/overshoot.",
+    "aggressive":  {"in": "razor_snap", "out": "suction",  "bridge": "push",  "fo": 7,  "fi": 9,  "amp": 0.15, "yaw": 9,  "drift_px": 2.5, "zoom_drift": 0.025, "hit": "recoil", "hit_amp": 0.07},
+    "euphoric":    {"in": "overshoot_pop", "out": "expo_in", "bridge": "zoom", "fo": 8, "fi": 12, "amp": 0.18, "yaw": 6, "drift_px": 3.0, "zoom_drift": 0.03, "hit": "overshoot_pop", "hit_amp": 0.06},
+    "tense":       {"in": "razor_snap", "out": "expo_in",  "bridge": "push",  "fo": 6,  "fi": 8,  "amp": 0.13, "yaw": 7,  "drift_px": 3.5, "zoom_drift": 0.02, "hit": "recoil", "hit_amp": 0.05},
+    "melancholic": {"in": "long_glide", "out": "sine_drift", "bridge": "zoom", "fo": 12, "fi": 30, "amp": 0.06, "yaw": 3,  "drift_px": 2.0, "zoom_drift": 0.035, "hit": "long_glide", "hit_amp": 0.02},
+    "brooding":    {"in": "expo_out",   "out": "expo_in",  "bridge": "zoom",  "fo": 10, "fi": 20, "amp": 0.08, "yaw": 4,  "drift_px": 1.5, "zoom_drift": 0.03, "hit": "expo_out", "hit_amp": 0.03},
+    "dreamy":      {"in": "long_glide", "out": "sine_drift", "bridge": "swing", "fo": 12, "fi": 28, "amp": 0.07, "yaw": 5, "drift_px": 3.0, "zoom_drift": 0.03, "hit": "long_glide", "hit_amp": 0.02},
+    "groovy":      {"in": "snap_glide", "out": "suction",  "bridge": "push",  "fo": 8,  "fi": 12, "amp": 0.10, "yaw": 5,  "drift_px": 3.0, "zoom_drift": 0.025, "hit": "snap_glide", "hit_amp": 0.04}
+  }
+}

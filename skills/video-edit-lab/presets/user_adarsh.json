@@ -1,0 +1,65 @@
+{
+ "_doc": "Adarsh's standing preferences (from learnings section 10 + project-context). Loaded first by style_profile.py; override per edit.",
+ "format": {
+  "size": [
+   1920,
+   1080
+  ],
+  "fps": 60,
+  "aspect": "16:9",
+  "black_bars": false
+ },
+ "check_ins": [
+  "music map + drop by ear",
+  "storyboard doc before building",
+  "3-4 s intro preview",
+  "3 s A/B preview for taste calls (cutouts, tag, looks)"
+ ],
+ "density": "dense, highly reactive: many change points on onsets",
+ "loves": [
+  "paper-cut swaps (cutout stays, bg swaps on the next beat, then the cutout swaps)",
+  "bold glowing outlines that pulse with the music",
+  "masking + real-clip bg swaps with halftone/riso/manga",
+  "art-style shifts",
+  "negatives",
+  "colour maps",
+  "flares",
+  "echo",
+  "shakes",
+  "cinematic openings"
+ ],
+ "avoid": [
+  "still or slow showcase warps in slow sections (slideshow feel)",
+  "random floating words",
+  "song lyrics on screen",
+  "rounded fonts",
+  "black bars",
+  "mask ghost doubles / holes",
+  "foreground cutouts over fast frame roulettes (keep roulettes plain)",
+  "sticker-style cutouts (paper border + drop shadow off to the side)",
+  "beat-only brightness pops (flicker)",
+  "pace dropping mid-to-end while the music gets denser",
+  "fading before the last musical idea"
+ ],
+ "text": {
+  "default": "title + handle once; voice-line translations synced to syllables",
+  "voice_cards": "waveform, no name tag",
+  "tag": "creator tag stamped during the outro (strongest tail note), kept to the end; tag-only after the music fades"
+ },
+ "texture": {
+  "grain": 0.5,
+  "dust": false,
+  "bloom": 0.35
+ },
+ "motion": {
+  "everything_moves": true,
+  "stillness_target": {
+   "drops": 0.1,
+   "calm": 0.25
+  }
+ },
+ "theme": "one written theme bible per edit (<= 4 colours from the character's world, one texture, one print style, one motif, one type style, one signature); consistency over effect count",
+ "pace": "picture event rate follows music density; mid-to-end never slower than the build",
+ "feedback_style": "wants honest reasons (with numbers) when a recommendation overrides his pick",
+ "_updated": "2026-12-05 (LUFFY v1-v12)"
+}

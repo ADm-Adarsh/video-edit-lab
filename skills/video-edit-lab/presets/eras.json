@@ -1,0 +1,39 @@
+{
+ "_doc": "Anime visual era (vector 3): texture so effects enhance the source. 'texture' maps to the edl texture key.",
+ "modern": {
+  "label": "Modern digital (Ufotable, MAPPA)",
+  "texture": {
+   "grain": 0.5,
+   "dust": false,
+   "bloom": 0.35
+  },
+  "lean": "deep shadows, glow particles, volumetric bloom, crisp 60 fps slow-mo"
+ },
+ "retro": {
+  "label": "90s / early-2000s cel (Bebop, Evangelion, Berserk)",
+  "texture": {
+   "grain": 1.0,
+   "dust": true,
+   "bloom": 0.25
+  },
+  "lean": "VHS/CRT looks, chroma bleed, warm grain, stark title cards; no black bars unless the user asks"
+ },
+ "pastel": {
+  "label": "Pastel / Shinkai / KyoAni",
+  "texture": {
+   "grain": 0.3,
+   "dust": false,
+   "bloom": 0.5
+  },
+  "lean": "protect sky gradients, more halation, thin delicate type"
+ },
+ "stylized": {
+  "label": "Stylized / avant-garde (Monogatari, Chainsaw Man, Mob Psycho)",
+  "texture": {
+   "grain": 0.6,
+   "dust": false,
+   "bloom": 0.35
+  },
+  "lean": "palette inversions, symbolic flash text, 12 fps stutter accents"
+ }
+}

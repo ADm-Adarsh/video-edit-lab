@@ -1,0 +1,64 @@
+{
+ "_doc": "Edit type (vector 1): structure rules. Read by style_profile.py. The music still sets cut timing.",
+ "hype": {
+  "label": "Hype / sakuga / action flow",
+  "pacing": "cut on the felt pulse; hyper cuts only in fills",
+  "bridges": [
+   "push",
+   "whip",
+   "punch",
+   "zoom"
+  ],
+  "text_policy": "title + handle; impact words only if supplied",
+  "effect_budget": 0.9,
+  "note": "kinetic continuity: carry screen direction through bridges"
+ },
+ "character": {
+  "label": "Character study / profile (badass or tragic)",
+  "pacing": "holds on signature poses and eyes; ramps isolate micro-expressions",
+  "bridges": [
+   "punch",
+   "zoom",
+   "swing"
+  ],
+  "text_policy": "name + one supplied quote or voice-line translation",
+  "effect_budget": 0.7,
+  "note": "hero shots: eyes, smirk, weapon draw; ramps lock on the expression"
+ },
+ "atmospheric": {
+  "label": "Atmospheric / vibe (chill or sad)",
+  "pacing": "2-4 s holds, cut on breaths and phrase ends",
+  "bridges": [
+   "zoom",
+   "swing",
+   "none"
+  ],
+  "text_policy": "title once, thin type",
+  "effect_budget": 0.35,
+  "note": "no showcase warps in slow parts; motion = drift + long glides"
+ },
+ "narrative": {
+  "label": "Story / narrative",
+  "pacing": "scene order follows cause and effect; lip-sync dialogue",
+  "bridges": [
+   "none",
+   "zoom",
+   "push"
+  ],
+  "text_policy": "dialogue subtitles the user supplies",
+  "effect_budget": 0.5,
+  "note": "J/L cuts carry dialogue; effects never cover a story beat"
+ },
+ "mograph": {
+  "label": "Mograph / typography-driven",
+  "pacing": "text events on accents; footage as a canvas",
+  "bridges": [
+   "push",
+   "whip",
+   "swing"
+  ],
+  "text_policy": "text-heavy ONLY with words the user supplies (never lyrics)",
+  "effect_budget": 0.8,
+  "note": "split screens, masked frames, halftone overlays"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "track": "CSM x TIFFANY DAY- music.mp3",
+ "duration": 66.58,
+ "bpm": 132.0,
+ "beat": 0.4545,
+ "bar": 1.818,
+ "phrase_4bars": 7.273,
+ "feel": "half-time phonk (felt pulse 66 BPM)",
+ "grid_anchor_downbeat": 25.836,
+ "confidence": "drop-2 808 grid tight (7 ms median dev); drop-1 808 pattern syncopated; full-track auto grid unreliable because intro has no drums",
+ "sections": [
+  [
+   "stutter_chops",
+   0,
+   2.25
+  ],
+  [
+   "melodic_intro",
+   2.25,
+   21.6
+  ],
+  [
+   "silence_countdown",
+   21.6,
+   25.8
+  ],
+  [
+   "drop1",
+   25.84,
+   40.85
+  ],
+  [
+   "stop",
+   40.85,
+   41.45
+  ],
+  [
+   "reland_grooveB",
+   41.47,
+   46.75
+  ],
+  [
+   "riser_bass_out",
+   46.75,
+   49.4
+  ],
+  [
+   "drop2",
+   49.47,
+   63.6
+  ],
+  [
+   "808_tail",
+   63.6,
+   66.5
+  ]
+ ],
+ "vibe_points": {
+  "chops": [
+   0.0,
+   1.13,
+   2.25
+  ],
+  "countdown_picks": [
+   24.1,
+   24.5,
+   25.0
+  ],
+  "land1": 25.84,
+  "phrase": [
+   33.11,
+   56.74
+  ],
+  "kick_roll_fill": 39.21,
+  "stop": 40.85,
+  "reland": 41.47,
+  "riser_peak": 49.1,
+  "land2": 49.47,
+  "turnaround_rolls_drop2": [
+   59.64,
+   60.12
+  ],
+  "final_hit": 63.55,
+  "dives_808": [
+   26.6,
+   34.0,
+   39.67,
+   52.21,
+   58.48
+  ],
+  "intro_swells": [
+   [
+    7.9,
+    10.9
+   ],
+   [
+    15.0,
+    18.8
+   ]
+  ]
+ },
+ "status": "DROP 1 at 25.84 needs confirming by ear"
+}

@@ -1,0 +1,59 @@
+{
+ "_doc": "Character persona (vector 4): look + motion texture. Overrides the mood family's wobble/overshoot; never cut timing.",
+ "stoic": {
+  "label": "Stoic / cold / calculated (Levi, Gojo, Ayanokoji)",
+  "font": "display_sharp",
+  "palette": "cool desaturated + one stark accent",
+  "motion": {
+   "drift_px": 0.8,
+   "hit": "expo_out",
+   "in": "razor_snap"
+  },
+  "fx": "precise geometric cuts, no sloppy wobble, no chroma mess"
+ },
+ "chaotic": {
+  "label": "Chaotic / unhinged (Sukuna, Denji, Bakugo)",
+  "font": "display_condensed",
+  "palette": "red / orange / black, high contrast",
+  "motion": {
+   "drift_px": 4.0,
+   "hit": "recoil",
+   "hit_amp": 0.09,
+   "yaw": 12
+  },
+  "fx": "heavy shake, inverted impact frames, velocity spikes"
+ },
+ "tragic": {
+  "label": "Tragic / melancholic / gentle (Violet, Kaneki, Thorfinn)",
+  "font": "serif_editorial",
+  "palette": "muted, nostalgic, soft vignette",
+  "motion": {
+   "drift_px": 2.0,
+   "in": "long_glide",
+   "hit": "long_glide",
+   "hit_amp": 0.02
+  },
+  "fx": "slow ease-out drifts, lingering holds on faces"
+ },
+ "royal": {
+  "label": "Royalty / mythic / godlike (Gilgamesh, Madara, Griffith)",
+  "font": "serif_classic",
+  "palette": "gold / crimson accents, symmetry",
+  "motion": {
+   "drift_px": 1.2,
+   "in": "long_glide",
+   "hit": "recoil",
+   "hit_amp": 0.08
+  },
+  "fx": "majestic slow-mo sweeps, bass-drop shockwaves"
+ },
+ "hero": {
+  "label": "Determined hero / rival (Yuji, Tanjiro, Deku)",
+  "font": "display_sharp",
+  "palette": "warm with one hot accent",
+  "motion": {
+   "drift_px": 2.5
+  },
+  "fx": "rising motion on lifts, light bursts on hits"
+ }
+}

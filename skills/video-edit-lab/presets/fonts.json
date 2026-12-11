@@ -1,0 +1,62 @@
+{
+ "_doc": "Font roles -> installed files (checked with fc-match). Add OFL fonts to Cowork001/fonts/ (e.g. BebasNeue, Cinzel, PlayfairDisplay) and list them under 'user'. Sharp by default: rounded fonts were rejected (learnings 6).",
+ "roles": {
+  "display_sharp": {
+   "file": "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf",
+   "stretch": 1.35,
+   "tracking": -0.02,
+   "use": "default titles, names, impact words"
+  },
+  "display_condensed": {
+   "file": "/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf",
+   "stretch": 1.0,
+   "tracking": -0.03,
+   "use": "phonk / trap / aggressive, tall condensed",
+   "user_alt": "BebasNeue-Regular.ttf"
+  },
+  "display_wide": {
+   "file": "/usr/share/fonts/truetype/google-fonts/ofl/archivoblack/ArchivoBlack-Regular.ttf",
+   "stretch": 1.1,
+   "tracking": -0.02,
+   "use": "heavy wide stamps"
+  },
+  "serif_editorial": {
+   "file": "/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-Regular.ttf",
+   "stretch": 1.0,
+   "tracking": 0.12,
+   "use": "tragic / emotional, wide tracking",
+   "user_alt": "PlayfairDisplay-Regular.ttf"
+  },
+  "serif_classic": {
+   "file": "/usr/share/fonts/truetype/google-fonts/ofl/cardo/Cardo-Regular.ttf",
+   "stretch": 1.0,
+   "tracking": 0.15,
+   "use": "royal / mythic caps",
+   "user_alt": "Cinzel-Regular.ttf"
+  },
+  "sans_light": {
+   "file": "/usr/share/fonts/opentype/inter/InterDisplay-Light.otf",
+   "stretch": 1.0,
+   "tracking": 0.15,
+   "use": "atmospheric thin type, credits"
+  },
+  "kanji_accent": {
+   "file": "/usr/share/fonts/opentype/noto/NotoSerifCJK-Black.ttc",
+   "stretch": 1.0,
+   "tracking": 0.1,
+   "use": "vertical side accent: character name or technique in Japanese, only when meaningful"
+  }
+ },
+ "user_dir": "Cowork001/fonts/",
+ "user": [],
+ "roulette": {
+  "_doc": "v1.9.0 font roulette sets for lyrics/stack \"fonts\" (sandbox paths; on the PC point at Cowork001/fonts/). Mix weights, avoid hairline scripts on phones.",
+  "editorial": [
+   "/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf",
+   "/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-Regular.ttf",
+   "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf",
+   "/usr/share/fonts/truetype/google-fonts/ofl/archivoblack/ArchivoBlack-Regular.ttf",
+   "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf"
+  ]
+ }
+}
